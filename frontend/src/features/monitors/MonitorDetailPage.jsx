@@ -220,7 +220,7 @@ export function MonitorDetailPage() {
                       <LineChart data={series} margin={{ top: 8, right: 8, bottom: 0, left: -12 }}>
                         <CartesianGrid stroke="var(--line)" vertical={false} />
                         <XAxis dataKey="label" tick={axisStyle} tickLine={false} axisLine={{ stroke: "var(--line)" }} minTickGap={32} />
-                        <YAxis tick={axisStyle} tickLine={false} axisLine={false} unit=" ms" width={64} />
+                        <YAxis tick={axisStyle} tickLine={false} axisLine={false} unit=" ms" width={84} />
                         <Tooltip contentStyle={tooltipStyle} formatter={(value) => [formatMs(value), "Average"]} labelFormatter={(label, items) => formatDateTime(items[0]?.payload.bucket)} />
                         <Line type="monotone" dataKey="averageResponseTimeMs" stroke="var(--accent)" strokeWidth={2} dot={false} isAnimationActive={false} />
                       </LineChart>
