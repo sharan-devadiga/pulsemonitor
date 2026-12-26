@@ -1,0 +1,12 @@
+const entities = {
+  "&": "&amp;",
+  "<": "&lt;",
+  ">": "&gt;",
+  '"': "&quot;",
+  "'": "&#39;",
+};
+
+export const escapeHtml = (value) =>
+  String(value ?? "").replace(/[&<>"']/g, (character) => entities[character]);
+
+export const singleLine = (value) => String(value ?? "").replace(/[\r\n]+/g, " ").trim();
