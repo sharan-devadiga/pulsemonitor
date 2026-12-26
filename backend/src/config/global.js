@@ -1,0 +1,15 @@
+export const RESPONSE = {
+  SUCCESS: { code: 200, message: "Everything worked as expected" },
+  CREATED: { code: 201, message: "Created successfully" },
+  ACCEPTED: { code: 202, message: "Accepted" },
+  VALIDATION_FAILED: { code: 400, message: "Validation failed" },
+  REQUIRED: { code: 400, message: "is required" },
+  INVALID: { code: 400, message: "is invalid" },
+  UNAUTHORIZED: { code: 401, message: "Unauthorized" },
+  ACCESS_DENIED: { code: 403, message: "Access Denied" },
+  NOT_FOUND: { code: 404, message: "not found" },
+  ALREADY_EXISTS: { code: 409, message: "already exists" },
+  CONFLICT: { code: 409, message: "Conflict" },
+  TOO_MANY_REQUESTS: { code: 429, message: "Too many requests" },
+  UNKNOWN_ERROR: { code: 500, message: "Something went wrong" },
+};
